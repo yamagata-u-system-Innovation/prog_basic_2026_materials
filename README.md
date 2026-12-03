@@ -24,5 +24,6 @@
 | 第5回 | 10/30 | [week05](week05/) — 条件分岐（if）の例題8本（[examples](week05/examples/)）、練習①〜③（[practice](week05/practice/)）、課題A05（[judge.py](week05/judge.py) のひな形、[answer.md](week05/answer.md) の記入様式） |
 | 第6回 | 11/6（オンデマンド） | [week06](week06/) — 繰り返し（for）の例題8本（[examples](week06/examples/)）、練習①〜③（[practice](week06/practice/)）、課題A06（[count.py](week06/count.py) のひな形、[answer.md](week06/answer.md) の記入様式） |
 | 第7回 | 11/13 | [week07](week07/) — 演習・整理回①：第3〜6回の整理の例題7本（[examples](week07/examples/)）、演習①〜③（[practice](week07/practice/)）、課題A07（[review.py](week07/review.py) のひな形、[answer.md](week07/answer.md) の記入様式） |
+| 第10回 | 12/4 | [week10](week10/) — 中間試験の振り返りと解説：試験に出たプログラム10本（[examples](week10/examples/)）、類題A〜C（[practice](week10/practice/)）、課題A10（[retry.py](week10/retry.py) のひな形、[answer.md](week10/answer.md) の記入様式） |
 
 （以降の回は、講義の前に追加します。）
