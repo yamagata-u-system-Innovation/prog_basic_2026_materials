@@ -26,5 +26,6 @@
 | 第7回 | 11/13 | [week07](week07/) — 演習・整理回①：第3〜6回の整理の例題7本（[examples](week07/examples/)）、演習①〜③（[practice](week07/practice/)）、課題A07（[review.py](week07/review.py) のひな形、[answer.md](week07/answer.md) の記入様式） |
 | 第10回 | 12/4 | [week10](week10/) — 中間試験の振り返りと解説：試験に出たプログラム10本（[examples](week10/examples/)）、類題A〜C（[practice](week10/practice/)）、課題A10（[retry.py](week10/retry.py) のひな形、[answer.md](week10/answer.md) の記入様式） |
 | 第11回 | 12/11 | [week11](week11/) — 関数と処理の部品化：関数の例題12本（[examples](week11/examples/)）、練習①〜③（[practice](week11/practice/)）、課題A11（[myfunc.py](week11/myfunc.py) のひな形、[answer.md](week11/answer.md) の記入様式） |
+| 第12回 | 12/18 | [week12](week12/) — エラーとデバッグの考え方：エラーと間違いさがしの例題16本（[examples](week12/examples/)。わざと間違いを入れてあります）、練習①〜③（[practice](week12/practice/)）、課題A12（[debug.py](week12/debug.py) を直す、[answer.md](week12/answer.md) の記入様式） |
 
 （以降の回は、講義の前に追加します。）
